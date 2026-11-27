@@ -1,3 +1,5 @@
+> **Versión EFT integrada:** Ver [INTEGRACION_EFT.md](INTEGRACION_EFT.md) para iniciar React + backend + Docker. La aplicación activa es `AppIntegrado.jsx`.
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.

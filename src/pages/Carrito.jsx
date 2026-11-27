@@ -148,25 +148,10 @@ export default function Carrito({
                 Total: ${formatoPrecio(total)}
               </h2>
 
-              <button
-                type="button"
-                className="btn btn-clanky btn-lg mt-2"
-                onClick={() =>
-                  window.alert(
-                    'El siguiente paso será implementar el checkout.'
-                  )
-                }
-              >
-                
-<a
-  href="#/checkout"
-  className="btn btn-clanky btn-lg mt-2"
->
-  <i className="bi bi-credit-card me-2"></i>
-  Continuar con la compra
-</a>
-
-              </button>
+              <a href="#/checkout" className="btn btn-clanky btn-lg mt-2">
+                <i className="bi bi-credit-card me-2"></i>
+                Continuar con la compra
+              </a>
             </div>
           </div>
         </>
